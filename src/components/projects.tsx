@@ -47,7 +47,7 @@ const projects: Project[] = [
 // One list so the product and side projects share width + hover behavior.
 const ListOfProjects: React.FC = () => {
   return (
-    <section id="projects" className="mb-24 scroll-mt-24">
+    <section id="projects" className="mb-16 scroll-mt-24">
       <ol className="group/list flex flex-col" role="list">
         <ProductCard {...product} />
 

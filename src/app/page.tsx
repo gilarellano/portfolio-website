@@ -1,4 +1,4 @@
-import { Bio, ListOfProjects, TopNav } from "@/components";
+import { Bio, ListOfProjects, PrivacyFooter, TopNav } from "@/components";
 
 import ClientWrapper from "@/components/ClientWrapper";
 import AreaChartWrapper from "@/components/AreaChart/AreaChartWrapper";
@@ -21,9 +21,10 @@ export default async function Home() {
       </ClientWrapper>
 
       {/* Single-column body — sections cascade in (slide-enter) */}
-      <main className="slide-enter-content mx-auto max-w-2xl px-6 pb-24 pt-12 md:px-8">
+      <main className="slide-enter-content mx-auto max-w-2xl px-6 pb-12 pt-12 md:px-8">
         <Bio />
         <ListOfProjects />
+        <PrivacyFooter />
       </main>
     </div>
   );

@@ -18,15 +18,22 @@ You can copy and fork this repo for your own site as long as you link back to [m
 
 ```
 $PROJECT_ROOT
-├── app
-│   ├── api               # Backend routes and API handlers
-│   ├── layout.tsx        # Layout component
-│   ├── not-found.tsx     # 404 page
-│   └── page.tsx          # Main page
-├── assets
-│   └── icons             # Static icons
-├── components            # React components
-├── lib                   # Utility modules and helper functions
-├── styles                # Global CSS styles
-└── utils                 # Utility functions and hooks
+├── public                    # Images, favicon, resume, social previews
+├── src
+│   ├── app
+│   │   ├── api               # Weekly visitor-summary cron route
+│   │   ├── layout.tsx        # Root layout, fonts, analytics
+│   │   ├── not-found.tsx     # 404 page
+│   │   └── page.tsx          # Home page
+│   ├── assets
+│   │   └── icons             # SVG icons
+│   ├── components
+│   │   ├── AreaChart         # Visitor and load-time sparklines in the nav
+│   │   ├── VisitorGlobe      # Globe and "Hello from" greeting
+│   │   └── ...               # Bio, projects, nav, footer, theme toggle
+│   ├── lib                   # Server actions, database queries, metadata
+│   ├── styles                # Global CSS and theme colors
+│   └── utils                 # Client hooks (page load time, scroll tracking)
+├── tailwind.config.ts
+└── vercel.json               # Cron schedule
 ```
